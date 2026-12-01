@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportZone | Deportes</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#" aria-label="SportZone inicio">
+        <svg class="logo-svg" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M6 16 H26 M16 6 V26" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="16" r="5" fill="currentColor"/>
+        </svg>
+        <span class="logo-text">SportZone</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="search-bar">
+        <input type="search" id="searchInput" placeholder="Buscar deportes..." aria-label="Buscar productos" />
+        <select id="categoryFilter" aria-label="Filtrar por categoría">
+          <option value="all">Todas las categorías</option>
+          <option value="calzado">Calzado</option>
+          <option value="fitness">Fitness</option>
+          <option value="futbol">Fútbol</option>
+          <option value="ciclismo">Ciclismo</option>
+          <option value="accesorios">Accesorios</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Supera tus límites</h1>
+      <p>Equipamiento deportivo para entrenar, competir y disfrutar.</p>
+    </section>
+
+    <section id="catalogo" class="catalog">
+      <h2 class="section-title">Catálogo de productos</h2>
+      <div class="product-grid">
+        <article class="product-card" data-sku="DEP-001" data-category="calzado">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/ff6b35?text=Zapatillas" alt="Zapatillas running" />
+          <span class="product-sku">DEP-001</span>
+          <h2 class="product-name">Zapatillas Running Pro</h2>
+          <span class="product-category">Calzado</span>
+          <span class="product-price" data-price="79.99">$79.99</span>
+          <span class="product-stock">Disponible (28 unidades)</span>
+          <p class="product-description">Zapatillas ligeras con amortiguación reactiva y suela de alto agarre para running.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-002" data-category="fitness">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/facc15?text=Mancuernas" alt="Mancuernas" />
+          <span class="product-sku">DEP-002</span>
+          <h2 class="product-name">Mancuernas Ajustables 20kg</h2>
+          <span class="product-category">Fitness</span>
+          <span class="product-price" data-price="99.00">$ 99.00</span>
+          <span class="product-stock">Disponible (10 unidades)</span>
+          <p class="product-description">Par de mancuernas con discos intercambiables y agarre antideslizante.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-003" data-category="fitness">
+          <div class="product-badge badge-low">Pocas unidades</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/ff6b35?text=Esterilla" alt="Esterilla yoga" />
+          <span class="product-sku">DEP-003</span>
+          <h2 class="product-name">Esterilla de Yoga Premium</h2>
+          <span class="product-category">Fitness</span>
+          <span class="product-price" data-price="34.99">$34.99</span>
+          <span class="product-stock">Pocas unidades (4)</span>
+          <p class="product-description">Esterilla antideslizante de 6mm de grosor, material ecológico y correa de transporte.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-004" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/facc15?text=Botella+Termica" alt="Botella térmica" />
+          <span class="product-sku">DEP-004</span>
+          <h2 class="product-name">Botella Térmica Acero Inoxidable 750ml</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="34.50">$34.50</span>
+          <span class="product-stock">Disponible (22 unidades)</span>
+          <p class="product-description">Botella térmica deportiva de doble pared, mantiene temperatura por 24h. Tapa con pajita.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-005" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/ff6b35?text=Mochila" alt="Mochila deportiva" />
+          <span class="product-sku">DEP-005</span>
+          <h2 class="product-name">Mochila Deportiva 30L</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="49.99">$49.99</span>
+          <span class="product-stock">Disponible (16 unidades)</span>
+          <p class="product-description">Mochila resistente al agua con compartimento para calzado y bolsillo para hidratación.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-006" data-category="futbol">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/facc15?text=Balon" alt="Balón de fútbol" />
+          <span class="product-sku">DEP-006</span>
+          <h2 class="product-name">Balón de Fútbol Oficial Talla 5</h2>
+          <span class="product-category">Fútbol</span>
+          <span class="product-price" data-price="29.99">$29.99</span>
+          <span class="product-stock">Disponible (40 unidades)</span>
+          <p class="product-description">Balón cosido a máquina con cámara de aire butílica para mejor retención.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-007" data-category="fitness">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/ff6b35?text=Guantes" alt="Guantes gym" />
+          <span class="product-sku">DEP-007</span>
+          <h2 class="product-name">Guantes de Gimnasio Antideslizantes</h2>
+          <span class="product-category">Fitness</span>
+          <span class="product-price" data-price="19.50">$19.50</span>
+          <span class="product-stock">Disponible (35 unidades)</span>
+          <p class="product-description">Guantes con palma acolchada y muñequera ajustable para levantamiento de pesas.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-008" data-category="fitness">
+          <div class="product-badge badge-out">Agotado</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/facc15?text=Bicicleta" alt="Bicicleta estática" />
+          <span class="product-sku">DEP-008</span>
+          <h2 class="product-name">Bicicleta Estática Magnética</h2>
+          <span class="product-category">Fitness</span>
+          <span class="product-price" data-price="299.00">$299.00</span>
+          <span class="product-stock">Agotado (0 unidades)</span>
+          <p class="product-description">Bicicleta de spinning con resistencia magnética, monitor LCD y sillín ajustable.</p>
+          <button class="btn-add" disabled>Agotado</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-009" data-category="accesorios">
+          <div class="product-badge badge-stock">En stock</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/ff6b35?text=Reloj" alt="Reloj deportivo" />
+          <span class="product-sku">DEP-009</span>
+          <h2 class="product-name">Reloj Deportivo Multifunción</h2>
+          <span class="product-category">Accesorios</span>
+          <span class="product-price" data-price="59.00">$59.00</span>
+          <span class="product-stock">Disponible (18 unidades)</span>
+          <p class="product-description">Reloj con cronómetro, alarma, luz LED y resistencia al agua 50m.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+
+        <article class="product-card" data-sku="DEP-010" data-category="ciclismo">
+          <div class="product-badge badge-low">Pocas unidades</div>
+          <img class="product-image" src="https://placehold.co/320x220/111/facc15?text=Casco" alt="Casco ciclismo" />
+          <span class="product-sku">DEP-010</span>
+          <h2 class="product-name">Casco de Ciclismo Ventilado</h2>
+          <span class="product-category">Ciclismo</span>
+          <span class="product-price" data-price="45.00">$45.00</span>
+          <span class="product-stock">Pocas unidades (3)</span>
+          <p class="product-description">Casco ligero con 18 ventilaciones, ajuste dial y visera desmontable.</p>
+          <button class="btn-add">Agregar al carrito</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacto">
+    <div class="footer-inner">
+      <div>
+        <h3>SportZone</h3>
+        <p>Rendimiento y pasión.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>Email: info@sportzone.example</p>
+        <p>Tel: +591 70000004</p>
+      </div>
+      <div>
+        <p>&copy; 2026 SportZone. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
